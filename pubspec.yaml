@@ -20,6 +20,21 @@ dev_dependencies:
     sdk: flutter
 
   flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.8
 
 flutter:
   uses-material-design: true
+
+# Icon Launcher Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+
+# Flutter Native Splash Configuration  
+flutter_native_splash:
+  color: "#FF5722"
+  image: "assets/icons/splash_icon.png"
+  android: true
+  ios: true
